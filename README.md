@@ -1,4 +1,4 @@
-# Sem 2 HW1: ML API + LLM API + Agent
+# Sem 1 HW2: ML API + LLM API + Agent
 
 Проект закрывает все части задания:
 
